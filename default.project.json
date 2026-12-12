@@ -1,0 +1,17 @@
+{
+  "name": "visibility-culling",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "VisibilityDemo": {
+        "$className": "Folder",
+        "demo": { "$path": "demo/demo.server.luau" },
+        "Visibility": { "$path": "src/Visibility.luau" },
+        "Proxy": { "$path": "src/Proxy.luau" },
+        "Audio": { "$path": "src/Audio.luau" },
+        "Honeypot": { "$path": "src/Honeypot.luau" }
+      }
+    }
+  }
+}

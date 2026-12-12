@@ -1,0 +1,7 @@
+sourcemap.json
+build/
+*.rbxl
+*.rbxlx
+.vscode/
+Thumbs.db
+desktop.ini
