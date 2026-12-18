@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>visibility-culling</title>
+<style>
+  body { margin: 0; background: #101010; color: #e6e3dc; font: 16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 64px 24px 96px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  p { margin: 0 0 16px; color: #b4b0a6; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: #7d7a72; margin: 34px 0 10px; font-weight: 600; }
+  ul { margin: 0; padding-left: 18px; color: #b4b0a6; }
+  li { margin: 4px 0; }
+  pre { background: #171715; border: 1px solid #262522; padding: 12px 14px; overflow-x: auto; font-size: 13px; color: #d8d4cb; }
+  a { color: #d9a15b; text-decoration: none; }
+  .back { font-size: 13px; color: #7d7a72; margin-bottom: 28px; display: block; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="https://reuterapi.github.io/">ReuterAPI</a>
+  <h1>visibility-culling</h1>
+  <p>Prototype for per-observer visibility in Roblox: never send the real character to a client that should not see it.</p>
+  <h2>What it does</h2>
+  <ul>
+    <li>clients get an anonymous clone made of parts, created when visible and deleted when not</li>
+    <li>audio is culled by the same visibility set</li>
+    <li>a honeypot for the one thing culling cannot close</li>
+    <li>does not patch ESP and never will; the README has the leak table</li>
+  </ul>
+  <h2>Run</h2>
+  <pre>lune run tests/run.luau
+foreman install
+rojo serve</pre>
+  <p><a href="https://github.com/ReuterAPI/visibility-culling">github.com/ReuterAPI/visibility-culling</a></p>
+</main>
+</body>
+</html>
