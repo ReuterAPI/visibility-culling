@@ -107,6 +107,12 @@ T.test("range is capped by MAX_RANGE, whatever the observer asks for", function(
 	T.falsy(V.canSee(huge, distant, CLEAR), "beyond MAX_RANGE")
 end)
 
+T.test("hysteresis does not push a target past MAX_RANGE either", function()
+	local huge = observer({ range = 999999 })
+	local lingering = candidate({ position = v(0, 0, -(V.MAX_RANGE + 50)), radius = 1, visible = true })
+	T.falsy(V.canSee(huge, lingering, CLEAR), "beyond MAX_RANGE with slack")
+end)
+
 -- frustum ---------------------------------------------------------------------------------------------
 
 T.test("the cone edge is where the observer says it is", function()

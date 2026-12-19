@@ -84,7 +84,7 @@ end
 -- radius counts, so a big target is in range while any part of it is
 function V.inRange(observer: Observer, candidate: Candidate): boolean
 	local reach: number = math.min(observer.range, V.MAX_RANGE) * slackFor(observer, candidate.visible)
-	return V.length(V.sub(candidate.position, observer.eye)) - candidate.radius <= reach
+	return V.length(V.sub(candidate.position, observer.eye)) - candidate.radius <= math.min(reach, V.MAX_RANGE)
 end
 
 -- the candidate is a sphere, so its angular radius widens the cone. a big thing overlapping the edge

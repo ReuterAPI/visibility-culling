@@ -56,13 +56,13 @@ src/Honeypot.luau      the trap
 demo/                  builds its own wall and two bots, prints the visible set every tick
 ```
 
-The raycast is a parameter, not a call. That's why 36 tests run with fake geometry and no engine -
+The raycast is a parameter, not a call. That's why 37 tests run with fake geometry and no engine -
 the part where this kind of system actually breaks is the decision logic, not the engine calls.
 
 ## Run it
 
 ```
-lune run tests/run.luau        36 passed
+lune run tests/run.luau        37 passed
 rojo serve default.project.json
 ```
 
